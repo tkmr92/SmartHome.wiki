@@ -11,7 +11,7 @@ _This collection will be where the various shopping lists users created are stor
 `owner: username of user that created the shopping list. Grants ability to delete or edit the list.`  
 `invitees: Users that have been invited to view the shopping list.`  
 `public: Boolean, determines if anyone other than owner and invitees can see the list.`  
-`list: List/Array. A list of items`  
+`list_items: List/Array. A list of items`  
 
 
 # Tasks
