@@ -10,6 +10,7 @@ _This collection will be where the various shopping lists users created are stor
 `list_id: Lowercase name. Allows for easier selecting later.`  
 `owner: username of user that created the shopping list. Grants ability to delete or edit the list.`  
 `list_type: A short description of what kind of shopping list this is, such as 'Grocery'`  
+`store_name: What store this list is for.`  
 `invitees: Users that have been invited to view the shopping list.`  
 `public: Boolean, determines if anyone other than owner and invitees can see the list.`  
 `list_items: List/Array. A list of items`  
